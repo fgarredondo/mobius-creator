@@ -1,225 +1,82 @@
 # Mobius Creator
 
-**Impresora 3D delta reparable, modificable y adaptada a componentes disponibles en Argentina.**
+[English version](README.md)
 
-> **Estado actual:** desarrollo y prototipado activo.  
-> Todavía no existe una versión liberada para fabricación.
+**Una impresora 3D Delta experimental, diseñada con foco en la reparabilidad, la fabricación accesible y una ingeniería mecánica cuidadosamente fundamentada.**
 
-![Estructura principal de Mobius Creator](https://github.com/user-attachments/assets/8bc3c71f-5907-4190-829e-2219b956a86d)
+> **Estado actual:** Desarrollo y prototipado activo. Todavía no existe una versión liberada para fabricación.
 
-## Descripción
+![Estructura principal de Mobius Creator](images/renders/estructura%20principal.png)
 
-Mobius Creator es un proyecto de impresora 3D delta de gran formato, diseñado con énfasis en la reparabilidad, la disponibilidad de repuestos y la posibilidad de adaptación por parte de sus usuarios.
+## El proyecto
 
-El objetivo es desarrollar una máquina con un volumen y una velocidad de impresión considerables, que pueda ser construida, mantenida, modificada y reparada utilizando componentes estándar y alternativas disponibles en el mercado argentino, siempre que resulte técnicamente posible.
+Mobius Creator es un proyecto de impresora 3D Delta de gran formato desarrollado en Argentina. Su objetivo no es simplemente reunir determinados componentes, sino explorar cómo pueden convivir el rendimiento, la facilidad de mantenimiento, la accesibilidad y el diseño industrial en una máquina reproducible.
 
-La publicación abierta de los archivos de diseño está planificada una vez que exista una configuración suficientemente estable, documentada y validada.
+Se priorizan los componentes estándar reemplazables, los procesos de fabricación prácticos y los mecanismos que puedan comprenderse, regularse y repararse. La disponibilidad importa: una pieza teóricamente ideal no siempre es la mejor elección si resulta difícil conseguirla o sustituirla.
 
+Este enfoque también responde a la incertidumbre del comercio internacional y a los cambios en las políticas económicas y de importación de algunos países. No hay garantías de que una máquina, un repuesto propietario o un componente importado siga disponible con el paso del tiempo. Utilizar piezas estándar, intercambiables y fabricables localmente busca reducir esa dependencia y facilitar el mantenimiento de la máquina incluso cuando cambian las condiciones de abastecimiento.
 
-## ¿Por qué elegí una impresora delta?
+El diseño sigue evolucionando. Las soluciones mecánicas, dimensiones y elecciones de componentes son hipótesis por comprobar, no afirmaciones definitivas sobre el rendimiento. Está prevista la publicación abierta de los archivos editables de diseño y fabricación cuando exista una configuración suficientemente estable, documentada y validada.
 
-La elección de la cinemática delta responde principalmente a la posibilidad de repetir un mismo mecanismo en las tres torres.
+## ¿Por qué Delta?
 
-Al utilizar tres conjuntos mecánicos iguales, se reduce la cantidad de piezas diferentes que deben diseñarse, fabricarse, probarse y mantenerse. Una mejora realizada sobre el mecanismo de una torre puede aplicarse directamente a las otras dos.
+La cinemática Delta ofrece una combinación atractiva de mecanismos repetidos y movimiento expresivo. Tres torres similares permiten compartir diseños, procesos de fabricación, repuestos y mejoras, en lugar de multiplicar conjuntos diferentes.
 
-En la configuración actual, cada torre utiliza solamente tres modelos diferentes de piezas impresas en 3D. Sus extremos están integrados en las bases inferior y superior de la estructura.
+También hay una razón personal: desde que conocí las impresoras Delta me fascinaron sus movimientos fluidos, casi hipnóticos. Mobius Creator reúne ese interés con un desafío práctico de ingeniería.
 
-Como resultado, la estructura principal, incluidos los tensores de las correas, puede construirse a partir de cuatro modelos de piezas impresas en 3D y 4 chapas de aluminio cortadas mediante CNC.
+![Despiece explotado de la base](https://<scrubbed-url-domain>/user-attachments/assets/abb470a2-2a86-47c7-89b4-1313ba386a0f)
 
-Esta baja diversidad de componentes busca:
+## Enfoque de diseño
 
-- Simplificar la fabricación.
-- Reducir la cantidad de piezas que deben validarse.
-- Facilitar la identificación y el almacenamiento de repuestos.
-- Simplificar el armado y el mantenimiento.
-- Permitir que las mejoras se apliquen de manera uniforme a las tres torres.
+Mobius Creator busca equilibrar el rendimiento mecánico con la fabricación práctica, la disponibilidad de piezas, la reparabilidad y un diseño funcional claro. Combina impresión 3D, fabricación CNC y componentes estándar donde cada alternativa tiene sentido, sin depender de un único proceso.
 
-Sin embargo, la elección no fue solamente técnica. Desde que conocí las impresoras delta, siempre me fascinaron sus movimientos fluidos e hipnóticos. Esa combinación entre repetición mecánica, velocidad y movimiento terminó convirtiéndose en una parte central de Mobius Creator.
+Una distinción fundamental es la que existe entre **una mecánica estable y repetible** y **pequeñas desviaciones geométricas que pueden calibrarse**. Las decisiones y concesiones técnicas, incluidas las alternativas descartadas, se documentan por separado:
 
-<img width="3300" height="2550" alt="Despiece base" src="https://github.com/user-attachments/assets/abb470a2-2a86-47c7-89b4-1313ba386a0f" />
-<img width="2048" height="1536" alt="Tensor correa" src="https://github.com/user-attachments/assets/59e2f0c5-1e4c-4e42-9827-b95167aa4b26" />
-<img width="2048" height="1536" alt="Carro" src="https://github.com/user-attachments/assets/3b429b73-4fd4-45d2-b7f4-8f37e9632786" />
+- [Principios de diseño](DESIGN_PRINCIPLES_ES.md) | [Design Principles](DESIGN_PRINCIPLES.md)
+- [Decisiones de diseño](DESIGN_DECISIONS_ES.md) | [Design Decisions](DESIGN_DECISIONS.md)
 
-## Objetivos del proyecto
+![Tensor de correa](images/renders/tensor%20posicionado.png)
 
-El proyecto prioriza:
+![Carro](images/renders/carro%20lado%20ruedas.png)
 
-- Reparabilidad y facilidad de mantenimiento.
-- Disponibilidad local de repuestos.
-- Uso de componentes estándar.
-- Documentación técnica clara.
-- Publicación de archivos de diseño modificables.
-- Adaptación a diferentes presupuestos y disponibilidades.
-- Validación mediante prototipos y ensayos documentados.
-- Identificación de alternativas compatibles para componentes críticos.
+## Qué se está desarrollando
 
-## Especificaciones preliminares
+El concepto actual es una impresora Delta de gran formato con un objetivo aproximado de **350 mm de diámetro de impresión** y **al menos 350 mm de altura**, con **Klipper** como firmware previsto. Son objetivos de desarrollo, no especificaciones validadas.
 
-Las siguientes características representan el estado y los objetivos actuales del desarrollo. No deben considerarse especificaciones definitivas.
+El trabajo actual se concentra en la estructura de las torres y la base, los carros regulables, los tensores de correa, los brazos Delta y un efector compacto y fácil de mantener. La electrónica y los componentes de movimiento y extrusión pueden cambiar durante el prototipado.
 
-- **Arquitectura:** Delta.
-- **Diámetro objetivo de impresión:** 350 mm.
-- **Altura mínima objetivo de impresión:** 350 mm.
-- **Firmware previsto:** Klipper.
-- **Controladora prevista para el primer prototipo:** BTT SKR Mini.
-- **Computadora de control prevista:** BTT Pi.
-- **Extrusor previsto:** Sherpa Mini V3.
-- **Rótulas previstas:** IGUS KCLM-06-EK.
-- **Brazos previstos:** Fibra de carbono de 8 x 6 mm.
-- **EndStop previstos:** Opticos.
-- **Auto Nivelación:** Utilizando accesorio desmontable en la boquilla (tipo Biqu o Flsun).
-- **Hotend experimental:** Disipador Creality K1, Barrel de titanio, Bloque Volcano y Boquilla CHT.
-- **Efector experimental:** Nucleo impreso en 3D reforzado con placas de FR4 (tipo sandwitch). 
+En lugar de publicar cifras de velocidad o precisión sin comprobar, se documentarán resultados medidos cuando existan ensayos reproducibles.
 
-Las prestaciones de velocidad, aceleración, caudal, precisión y repetibilidad serán publicadas cuando puedan ser verificadas mediante ensayos reproducibles.
+## Estado del desarrollo y próximos pasos
 
-## Estado del proyecto
+La arquitectura y los diseños mecánicos preliminares están desarrollados, y el tensor de correa pasó por pruebas iniciales. La primera máquina completa **todavía no es una construcción validada**.
 
-Mobius Creator se encuentra en fase de desarrollo y prototipado.
+Las prioridades inmediatas son completar y montar el prototipo mecánico, fabricar y medir los brazos, y evaluar el movimiento de los carros, la tensión de las correas, la alineación y la rigidez. Después seguirán la integración electrónica y la configuración de Klipper, hasta llegar a las primeras pruebas de movimiento e impresión.
 
-Los archivos, dimensiones, componentes y soluciones mecánicas pueden cambiar durante esta etapa. Las versiones preparadas para fabricación serán identificadas explícitamente y estarán acompañadas por su documentación correspondiente.
+Antes de publicar una versión reproducible harán falta resultados documentados sobre repetibilidad de posicionamiento, precisión dimensional, estabilidad del movimiento, comportamiento térmico y mantenimiento. Los problemas conocidos y las alternativas fallidas también merecen quedar registrados.
 
-### Avances actuales
-
-- [x] Definición inicial de la arquitectura.
-- [x] Diseño de la estructura principal y las torres.
-- [x] Diseño y prueba inicial del tensor de correas.
-- [x] Desarrollo de un carro preliminar para validar el movimiento y las guías.
-- [x] Selección preliminar de la electrónica.
-- [ ] Fabricación de la estructura del primer prototipo (en proceso).
-- [ ] Diseño y fabricación del efector (en proceso).
-- [ ] Validación definitiva del carro.
-- [ ] Fabricación y medición de los brazos.
-- [ ] Integración electrónica.
-- [ ] Configuración inicial de Klipper.
-- [ ] Validación de movimiento.
-- [ ] Calibración geométrica.
-- [ ] Primera impresión.
-- [ ] Ensayos de repetibilidad y precisión.
-- [ ] Primera versión documentada para construcción externa.
-
-## Desarrollo del efector
-
-El efector se encuentra actualmente en etapa de diseño.
-
-La configuración preliminar utiliza:
-
-- Rótulas plásticas IGUS KCLM-06-EK.
-- Extrusor Sherpa Mini V3.
-- Disipador Creality K1.
-- Barrel de titanio.
-- Bloque calefactor tipo Volcano.
-- Boquilla CHT.
-- Nucleo impreso en 3D reforzado con placas de FR4 (tipo sandwitch). 
-
-Esta combinación busca mantener un conjunto compacto y de bajo peso, facilitar el mantenimiento y conservar un caudal de material adecuado para impresiones de gran tamaño y velocidad. El diseño se realizara priorizando el fácil acceso y cambio de sus componentes.
-
-La configuración podrá cambiar como resultado de las pruebas mecánicas, térmicas y de extrusión.
-
-## Criterios de validación
-
-Antes de publicar una primera versión reproducible se prevé evaluar, como mínimo:
-
-- Repetibilidad del posicionamiento.
-- Geometría y perpendicularidad de las torres.
-- Uniformidad de movimiento de los carros.
-- Estabilidad del sistema de correas.
-- Precisión dimensional.
-- Vibraciones y resonancias.
-- Temperatura de motores y electrónica.
-- Funcionamiento durante impresiones prolongadas.
-- Facilidad de mantenimiento y sustitución de componentes.
-
-Los resultados serán identificados como medidos, estimados o pendientes de validación.
-
-## Hoja de ruta
-
-### Etapa 1: prototipo mecánico
-
-- Completar el efector.
-- Fabricar y medir los brazos.
-- Validar carros, guías y tensores.
-- Verificar la geometría de la estructura.
-
-### Etapa 2: integración
-
-- Instalar la electrónica.
-- Preparar el cableado.
-- Configurar Klipper.
-- Realizar las primeras pruebas de movimiento.
-
-### Etapa 3: impresión y ensayos
-
-- Realizar la primera impresión.
-- Ajustar la calibración delta.
-- Medir repetibilidad y precisión.
-- Documentar fallas y modificaciones.
-- Realizar pruebas de impresión prolongadas.
-
-### Etapa 4: publicación reproducible
-
-- Congelar una configuración experimental.
-- Publicar la lista de materiales.
-- Publicar archivos de fabricación identificados por versión.
-- Preparar instrucciones de montaje.
-- Incorporar problemas conocidos y advertencias.
-- Convocar a los primeros constructores externos.
-
-## Licencia
-
-El proyecto se encuentra actualmente en fase de desarrollo y prototipado.
-
-Todavía no se han definido las licencias que se aplicarán a los diseños mecánicos, la electrónica, el software y la documentación.
-
-Salvo indicación expresa, la publicación de contenido en este repositorio no concede permiso para reproducir, modificar, fabricar, distribuir o comercializar los archivos o diseños publicados.
-
-Las licencias definitivas serán informadas antes de la publicación de la primera versión abierta y reproducible del proyecto.
-
-## Marca
-
-**Mobius Creator** es una marca registrada en la República Argentina.
-
-El nombre, el logotipo y los demás elementos identificatorios del proyecto no estarán incluidos automáticamente en las licencias abiertas que puedan aplicarse a los archivos de diseño, el software o la documentación.
-
-La autorización para utilizar los diseños no implicará una autorización para comercializar productos utilizando la marca Mobius Creator.
-
-## Advertencia
-
-Este proyecto contiene componentes mecánicos móviles, elementos calefaccionados, conexiones eléctricas y etapas experimentales que pueden presentar riesgos si se fabrican, conectan o utilizan incorrectamente.
-
-Las versiones experimentales no deben considerarse diseños terminados ni validados para producción.
-
-Antes de fabricar o modificar cualquier componente:
-
-1. Verificá la versión del archivo.
-2. Consultá la documentación disponible.
-3. Revisá los problemas conocidos.
-4. Comprobá las dimensiones, los materiales y la compatibilidad.
-5. No dejes el prototipo funcionando sin supervisión.
+Una futura versión incluirá lista de materiales, archivos editables de fabricación identificados por versión, instrucciones de montaje y resultados de validación. Hasta entonces, el contenido del repositorio debe considerarse material de desarrollo y no instrucciones listas para construir.
 
 ## Imágenes del desarrollo
 
-
 ### Soporte superior de la torre
 
-![Soporte superior de la torre](https://github.com/user-attachments/assets/ba235d99-059a-4ee0-8339-9d9bb1cc3e29)
+![Soporte superior de la torre](images/prototipo/soporte%20superior%20torre.JPG)
 
 ### Detalle del carro
 
-![Detalle del carro](https://github.com/user-attachments/assets/0ae5da21-a42a-4deb-bd17-aea6d9d68dd7)
+![Detalle del carro](images/prototipo/detalle%20carro.JPG)
 
 ## Participación
 
-El proyecto todavía no se encuentra en una etapa de construcción pública.
+Son bienvenidos los comentarios sobre disponibilidad de componentes en Argentina, métodos alternativos de fabricación, reparabilidad, riesgos mecánicos y métodos de medición. El proyecto todavía no está en etapa de construcción pública; se prevén instrucciones formales para contribuir con la primera versión experimental reproducible.
 
-Sin embargo, son bienvenidos los comentarios relacionados con:
+## Licencias y marca
 
-- Disponibilidad de componentes en Argentina.
-- Experiencias con impresoras delta.
-- Alternativas de componentes.
-- Métodos de medición y validación.
-- Reparabilidad.
-- Documentación técnica.
-- Posibles problemas mecánicos o de mantenimiento.
+Todavía no se han definido las licencias de los diseños mecánicos, la electrónica, el software y la documentación. Salvo indicación expresa, publicar contenidos en este repositorio no concede permiso para reproducir, modificar, fabricar, distribuir o comercializar los archivos o diseños. Las licencias se anunciarán antes de la primera versión abierta y reproducible.
 
-Las instrucciones formales para contribuir serán publicadas cuando se libere la primera versión experimental reproducible.
+**Mobius Creator** es una marca registrada en Argentina. El nombre, el logotipo y otros elementos identificatorios no estarán incluidos automáticamente en futuras licencias abiertas. La autorización para utilizar los diseños no implicará autorización para comercializar productos bajo la marca Mobius Creator.
+
+## Advertencia de seguridad
+
+Este proyecto incluye mecanismos móviles, elementos calefaccionados, conexiones eléctricas y sistemas experimentales sin validar. Los archivos y prototipos no deben considerarse diseños terminados o listos para producción. Antes de fabricar o modificar piezas, verificá versiones, dimensiones, materiales, compatibilidad y problemas conocidos. No dejes un prototipo experimental funcionando sin supervisión.

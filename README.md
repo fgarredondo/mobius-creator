@@ -24,7 +24,7 @@ Delta kinematics offer a particularly appealing combination of repeated mechanis
 
 There is also a personal reason: the fluid, almost hypnotic motion of Delta printers was part of what drew me to them in the first place. Mobius Creator brings that fascination together with a practical engineering challenge.
 
-![Base structure](images/renders/Estructura%20base.png)
+![Exploded base assembly](https://<scrubbed-url-domain>/user-attachments/assets/abb470a2-2a86-47c7-89b4-1313ba386a0f)
 
 ## Design approach
 
