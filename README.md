@@ -14,6 +14,8 @@ Mobius Creator is a large-format Delta 3D printer project developed in Argentina
 
 The project favors replaceable standard components, practical fabrication processes, and mechanical solutions that can be understood, adjusted, and repaired. Availability matters: a theoretically ideal part is not always the best engineering choice if it is difficult to source or replace.
 
+This approach also responds to uncertainty in international trade and changing economic and import policies in some countries. There is no guarantee that a particular machine, proprietary spare part, or imported component will remain available over time. Designing around standard, interchangeable, and locally manufacturable parts is intended to reduce that dependency and help keep the machine serviceable even when supply conditions change.
+
 The design is still evolving. Mechanical solutions, dimensions, and component selections are hypotheses to be tested, not final claims of performance. An open release of editable design and fabrication files is planned once a sufficiently stable, documented, and validated configuration is available.
 
 ## Why Delta?
