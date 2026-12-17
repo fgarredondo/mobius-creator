@@ -24,13 +24,16 @@ Delta kinematics offer a particularly appealing combination of repeated mechanis
 
 There is also a personal reason: the fluid, almost hypnotic motion of Delta printers was part of what drew me to them in the first place. Mobius Creator brings that fascination together with a practical engineering challenge.
 
-![Exploded base assembly](images/renders/Estructura%20base.png)
+![Base structure](images/renders/Estructura%20base.png)
 
 ## Design approach
 
 Mobius Creator aims to balance mechanical performance with practical manufacturing, accessible parts, repairability, and a clear functional design. It uses 3D printing, CNC fabrication, and standard components where each makes sense, rather than committing to one manufacturing method.
 
-The guiding distinction is between **repeatable, stable mechanics** and **small geometric deviations that can be calibrated**. Design choices and trade-offs, including alternatives not selected, will be documented in dedicated design principles and design decisions files as the project develops.
+The guiding distinction is between **repeatable, stable mechanics** and **small geometric deviations that can be calibrated**. Design choices and trade-offs, including alternatives not selected, are documented separately:
+
+- [Design Principles](DESIGN_PRINCIPLES.md) | [Principios de diseño](DESIGN_PRINCIPLES_ES.md)
+- [Design Decisions](DESIGN_DECISIONS.md) | [Decisiones de diseño](DESIGN_DECISIONS_ES.md)
 
 ![Belt tensioner](images/renders/tensor%20posicionado.png)
 
