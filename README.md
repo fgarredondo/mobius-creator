@@ -24,15 +24,11 @@ There is also a personal reason: the fluid, almost hypnotic motion of Delta prin
 
 ![Base assembly](https://<scrubbed-url-domain>/user-attachments/assets/abb470a2-2a86-47c7-89b4-1313ba386a0f)
 
-## How it is being designed
+## Design approach
 
-The machine combines **3D-printed parts for complex geometries**, **CNC-cut components where their precision or structural role is justified**, and **standard parts where they make assembly and maintenance easier**. Aluminum plates in the base are intended not only to reinforce and enclose the structure, but also to establish common alignment references and limit the accumulation of tolerances across printed components.
+Mobius Creator aims to balance mechanical performance with practical manufacturing, accessible parts, repairability, and a clear functional design. It uses 3D printing, CNC fabrication, and standard components where each makes sense, rather than committing to one manufacturing method.
 
-Adjustment and fixation are separated where practical, including in the carriage and belt-tensioning concepts. The objective is to make mechanisms easier to set up without disturbing their adjustment when tightened.
-
-Another guiding idea is to prioritize **mechanical stability and repeatability over unattainable geometric perfection**. Klipper's Delta calibration can account for certain consistent geometric deviations; unpredictable play, deformation, and inconsistent motion still need mechanical solutions. The useful limits of this approach must be established through testing.
-
-The project's broader design principles and the reasoning behind individual choices are being documented separately, including alternatives rejected for cost, sourcing, repairability, or manufacturing reasons.
+The guiding distinction is between **repeatable, stable mechanics** and **small geometric deviations that can be calibrated**. Design choices and trade-offs, including alternatives not selected, will be documented in dedicated design principles and design decisions files as the project develops.
 
 ![Belt tensioner](https://<scrubbed-url-domain>/user-attachments/assets/59e2f0c5-1e4c-4e42-9827-b95167aa4b26)
 
