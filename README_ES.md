@@ -24,7 +24,7 @@ La cinemática Delta ofrece una combinación atractiva de mecanismos repetidos y
 
 También hay una razón personal: desde que conocí las impresoras Delta me fascinaron sus movimientos fluidos, casi hipnóticos. Mobius Creator reúne ese interés con un desafío práctico de ingeniería.
 
-![Despiece explotado de la base](https://<scrubbed-url-domain>/user-attachments/assets/abb470a2-2a86-47c7-89b4-1313ba386a0f)
+<img width="3300" height="2550" alt="base_exploted" src="https://github.com/user-attachments/assets/f14d4419-6522-4f9f-90b8-c1aaa65ab211" />
 
 ## Enfoque de diseño
 
