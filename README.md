@@ -2,216 +2,80 @@
 
 [Versión en español](README_ES.md)
 
-**A repairable and modifiable delta 3D printer adapted to components available in Argentina.**
+**An experimental Delta 3D printer designed around repairability, accessible manufacturing, and thoughtful mechanical engineering.**
 
-> **Current status:** active development and prototyping.
-> No version has yet been released for fabrication.
+> **Current status:** Active development and prototyping. No version has yet been released for fabrication.
 
-![Mobius Creator main structure](https://github.com/user-attachments/assets/8bc3c71f-5907-4190-829e-2219b956a86d)
+![Mobius Creator main structure](https://<scrubbed-url-domain>/user-attachments/assets/8bc3c71f-5907-4190-829e-2219b956a86d)
 
-## Description
+## The project
 
-Mobius Creator is a large-format delta 3D printer project designed with an emphasis on repairability, spare-part availability, and user adaptability.
+Mobius Creator is a large-format Delta 3D printer project developed in Argentina. Its goal is not simply to assemble a machine from a particular set of components, but to explore how performance, maintainability, accessibility, and industrial design can coexist in a reproducible machine.
 
-The goal is to develop a machine with considerable build volume and printing speed that can be built, maintained, modified, and repaired using standard components and alternatives available in the Argentine market whenever technically feasible.
+The project favors replaceable standard components, practical fabrication processes, and mechanical solutions that can be understood, adjusted, and repaired. Availability matters: a theoretically ideal part is not always the best engineering choice if it is difficult to source or replace.
 
-The open release of the design files is planned once a sufficiently stable, documented, and validated configuration is available.
+The design is still evolving. Mechanical solutions, dimensions, and component selections are hypotheses to be tested, not final claims of performance. An open release of editable design and fabrication files is planned once a sufficiently stable, documented, and validated configuration is available.
 
-## Why did I choose a delta printer?
+## Why Delta?
 
-The choice of delta kinematics is mainly based on the ability to repeat the same mechanism across all three towers. By using three identical mechanical assemblies, the number of different parts that need to be designed, manufactured, tested, and maintained is reduced. An improvement made to the mechanism of one tower can be applied directly to the other two.
+Delta kinematics offer a particularly appealing combination of repeated mechanisms and expressive motion. Three similar towers allow design work, fabrication methods, spare parts, and improvements to be shared across the machine instead of multiplied into many unique assemblies.
 
-In the current configuration, each tower uses only three different models of 3D-printed parts. Their ends are integrated into the lower and upper structural bases.
+There is also a personal reason: the fluid, almost hypnotic motion of Delta printers was part of what drew me to them in the first place. Mobius Creator brings that fascination together with a practical engineering challenge.
 
-As a result, the main structure, including the belt tensioners, can be built from four models of 3D-printed parts and four CNC-cut aluminum plates.
+![Base assembly](https://<scrubbed-url-domain>/user-attachments/assets/abb470a2-2a86-47c7-89b4-1313ba386a0f)
 
-This low component diversity is intended to:
+## How it is being designed
 
-- Simplify manufacturing.
-- Reduce the number of parts that need to be validated.
-- Make spare parts easier to identify and store.
-- Simplify assembly and maintenance.
-- Allow improvements to be applied consistently across all three towers.
+The machine combines **3D-printed parts for complex geometries**, **CNC-cut components where their precision or structural role is justified**, and **standard parts where they make assembly and maintenance easier**. Aluminum plates in the base are intended not only to reinforce and enclose the structure, but also to establish common alignment references and limit the accumulation of tolerances across printed components.
 
-However, the choice was not purely technical. Ever since I first encountered delta printers, I have been fascinated by their fluid, hypnotic movements. That combination of mechanical repetition, speed, and motion eventually became a central part of Mobius Creator.
- 
-<img width="3300" height="2550" alt="Base assembly " src="https://github.com/user-attachments/assets/abb470a2-2a86-47c7-89b4-1313ba386a0f" />
-<img width="2048" height="1536" alt="Belt tensioner " src="https://github.com/user-attachments/assets/59e2f0c5-1e4c-4e42-9827-b95167aa4b26" />
-<img width="2048" height="1536" alt="Carriage" src="https://github.com/user-attachments/assets/3b429b73-4fd4-45d2-b7f4-8f37e9632786" />
+Adjustment and fixation are separated where practical, including in the carriage and belt-tensioning concepts. The objective is to make mechanisms easier to set up without disturbing their adjustment when tightened.
 
-## Project goals
+Another guiding idea is to prioritize **mechanical stability and repeatability over unattainable geometric perfection**. Klipper's Delta calibration can account for certain consistent geometric deviations; unpredictable play, deformation, and inconsistent motion still need mechanical solutions. The useful limits of this approach must be established through testing.
 
-The project prioritizes:
+The project's broader design principles and the reasoning behind individual choices are being documented separately, including alternatives rejected for cost, sourcing, repairability, or manufacturing reasons.
 
-- Repairability and ease of maintenance.
-- Local availability of spare parts.
-- Use of standard components.
-- Clear technical documentation.
-- Publication of editable design files.
-- Adaptability to different budgets and component availability.
-- Validation through prototypes and documented testing.
-- Identification of compatible alternatives for critical components.
+![Belt tensioner](https://<scrubbed-url-domain>/user-attachments/assets/59e2f0c5-1e4c-4e42-9827-b95167aa4b26)
 
-## Preliminary specifications
+![Carriage](https://<scrubbed-url-domain>/user-attachments/assets/3b429b73-4fd4-45d2-b7f4-8f37e9632786)
 
-The following characteristics represent the current state and goals of the development. They should not be considered final specifications.
+## What is being developed
 
-- **Architecture:** Delta.
-- **Target print diameter:** 350 mm.
-- **Minimum target print height:** 350 mm.
-- **Planned firmware:** Klipper.
-- **Planned controller board for the first prototype:** BTT SKR Mini.
-- **Planned control computer:** BTT Pi.
-- **Planned extruder:** Sherpa Mini V3.
-- **Planned ball joints:** IGUS KCLM-06-EK.
-- **Planned arms:** 8 x 6 mm carbon-fiber tubes.
-- **Planned endstops:** Optical.
-- **Automatic bed leveling:** Using a removable nozzle-mounted accessory, similar to those used by BIQU or FLSUN.
-- **Experimental hotend:** Creality K1 heatsink, titanium heat break, Volcano heater block, and CHT nozzle.
-- **Experimental effector:** 3D-printed core reinforced with FR4 plates in a sandwich-type construction.
+The current concept is a large-format Delta machine targeting approximately **350 mm print diameter** and **at least 350 mm print height**, with **Klipper** as the planned firmware. These are development targets, not validated specifications.
 
-Speed, acceleration, flow rate, accuracy, and repeatability figures will be published once they can be verified through reproducible testing.
+Current work focuses on the tower and base structure, adjustable carriages, belt tensioners, Delta arms, and a compact, serviceable effector. Individual electronics, motion, and extrusion components remain subject to revision as prototypes are built and evaluated.
 
-## Project status
+Rather than publishing unverified speed or accuracy figures, the project will document measured results when repeatable tests are available.
 
-Mobius Creator is currently in the development and prototyping phase. Files, dimensions, components, and mechanical solutions may change during this stage.
+## Development status and next steps
 
-Versions prepared for fabrication will be explicitly identified and accompanied by the corresponding documentation.
+The architecture and preliminary mechanical designs have been developed, and the belt tensioner has undergone initial testing. The first complete machine is **not yet a validated build**.
 
-### Current progress
+The immediate priorities are to complete and assemble the mechanical prototype, fabricate and measure the arms, and evaluate carriage motion, belt tension, alignment, and rigidity. Electronics integration and Klipper configuration will follow, leading to first motion and printing tests.
 
-- [x] Initial architecture defined.
-- [x] Main structure and towers designed.
-- [x] Belt tensioner designed and initially tested.
-- [x] Preliminary carriage developed to validate motion and linear guides.
-- [x] Preliminary electronics selected.
-- [ ] First prototype structure fabricated (in progress).
-- [ ] Effector designed and fabricated (in progress).
-- [ ] Carriage design fully validated.
-- [ ] Arms fabricated and measured.
-- [ ] Electronics integrated.
-- [ ] Initial Klipper configuration completed.
-- [ ] Motion validated.
-- [ ] Geometric calibration completed.
-- [ ] First print completed.
-- [ ] Repeatability and accuracy tests completed.
-- [ ] First documented version prepared for external builders.
+Before a reproducible release, the design needs documented evidence of positioning repeatability, dimensional accuracy, stable motion, thermal behavior, and serviceability. Known limitations and failed approaches are as important to document as successful ones.
 
-## Effector development
-
-The effector is currently in the design stage. The preliminary configuration uses:
-
-- IGUS KCLM-06-EK polymer ball joints.
-- Sherpa Mini V3 extruder.
-- Creality K1 heatsink.
-- Titanium heat break.
-- Volcano-style heater block.
-- CHT nozzle.
-- 3D-printed core reinforced with FR4 plates in a sandwich-type construction.
-
-This combination is intended to keep the assembly compact and lightweight, simplify maintenance, and maintain an adequate material flow rate for large and fast prints.
-
-The design will prioritize easy access to and replacement of its components. The configuration may change based on mechanical, thermal, and extrusion testing.
-
-## Validation criteria
-
-Before publishing the first reproducible version, the project is expected to evaluate at least:
-
-- Positioning repeatability.
-- Tower geometry and perpendicularity.
-- Uniform carriage motion.
-- Belt-system stability.
-- Dimensional accuracy.
-- Vibrations and resonances.
-- Motor and electronics temperatures.
-- Operation during extended prints.
-- Ease of maintenance and component replacement.
-
-Results will be identified as measured, estimated, or pending validation.
-
-## Roadmap
-
-### Stage 1: Mechanical prototype
-
-- Complete the effector.
-- Fabricate and measure the arms.
-- Validate the carriages, guides, and tensioners.
-- Verify the geometry of the structure.
-
-### Stage 2: Integration
-
-- Install the electronics.
-- Prepare the wiring.
-- Configure Klipper.
-- Perform the first motion tests.
-
-### Stage 3: Printing and testing
-
-- Complete the first print.
-- Fine-tune delta calibration.
-- Measure repeatability and accuracy.
-- Document failures and modifications.
-- Perform extended printing tests.
-
-### Stage 4: Reproducible release
-
-- Freeze an experimental configuration.
-- Publish the bill of materials.
-- Publish versioned fabrication files.
-- Prepare assembly instructions.
-- Document known issues and warnings.
-- Invite the first external builders.
-
-## License
-
-The project is currently in the development and prototyping phase. The licenses that will apply to the mechanical designs, electronics, software, and documentation have not yet been defined.
-
-Unless expressly stated otherwise, publishing content in this repository does not grant permission to reproduce, modify, manufacture, distribute, or commercialize the published files or designs.
-
-The final licenses will be announced before the first open and reproducible version of the project is released.
-
-## Trademark
-
-**Mobius Creator** is a registered trademark in Argentina.
-
-The project name, logo, and other identifying elements will not automatically be included in any open licenses that may apply to the design files, software, or documentation.
-
-Authorization to use the designs will not constitute authorization to market products under the Mobius Creator trademark.
-
-## Warning
-
-This project contains moving mechanical components, heated elements, electrical connections, and experimental systems that may present risks if manufactured, connected, or used incorrectly.
-
-Experimental versions must not be considered finished designs or validated for production.
-
-Before manufacturing or modifying any component:
-
-1. Verify the file version.
-2. Review the available documentation.
-3. Check the known issues.
-4. Verify dimensions, materials, and compatibility.
-5. Do not leave the prototype operating unattended.
+A future release is intended to include a bill of materials, editable and versioned fabrication files, assembly guidance, and validation results. Until then, repository content should be treated as development material rather than build-ready instructions.
 
 ## Development images
 
 ### Upper tower support
 
-![Upper tower support](https://github.com/user-attachments/assets/ba235d99-059a-4ee0-8339-9d9bb1cc3e29)
+![Upper tower support](https://<scrubbed-url-domain>/user-attachments/assets/ba235d99-059a-4ee0-8339-9d9bb1cc3e29)
 
 ### Carriage detail
 
-![Carriage detail](https://github.com/user-attachments/assets/0ae5da21-a42a-4deb-bd17-aea6d9d68dd7)
+![Carriage detail](https://<scrubbed-url-domain>/user-attachments/assets/0ae5da21-a42a-4deb-bd17-aea6d9d68dd7)
 
 ## Participation
 
-The project is not yet at the public-build stage. However, feedback is welcome regarding:
+Feedback is welcome, particularly on component availability in Argentina, alternative manufacturing approaches, repairability, mechanical risks, and measurement methods. The project is not yet at the public-build stage; formal contribution guidelines are planned for the first reproducible experimental release.
 
-- Component availability in Argentina.
-- Experience with delta printers.
-- Alternative components.
-- Measurement and validation methods.
-- Repairability.
-- Technical documentation.
-- Potential mechanical or maintenance issues.
+## License and trademark
 
-Formal contribution guidelines will be published when the first reproducible experimental version is released.
+The licenses for the mechanical designs, electronics, software, and documentation have not yet been defined. Unless expressly stated otherwise, publication in this repository does not grant permission to reproduce, modify, manufacture, distribute, or commercialize the published files or designs. Licenses will be announced before the first open, reproducible release.
+
+**Mobius Creator** is a registered trademark in Argentina. The project name, logo, and other identifying elements will not automatically be included in future open licenses. Permission to use the designs will not imply permission to market products under the Mobius Creator trademark.
+
+## Safety notice
+
+This project involves moving mechanisms, heated components, electrical connections, and unvalidated experimental systems. Files and prototypes must not be treated as finished or production-ready designs. Check file versions, dimensions, materials, compatibility, and known issues before attempting fabrication or modification. Do not leave an experimental prototype operating unattended.
