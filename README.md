@@ -6,7 +6,7 @@
 
 > **Current status:** Active development and prototyping. No version has yet been released for fabrication.
 
-![Mobius Creator main structure](https://<scrubbed-url-domain>/user-attachments/assets/8bc3c71f-5907-4190-829e-2219b956a86d)
+![Mobius Creator main structure](images/renders/estructura%20principal.png)
 
 ## The project
 
@@ -24,7 +24,7 @@ Delta kinematics offer a particularly appealing combination of repeated mechanis
 
 There is also a personal reason: the fluid, almost hypnotic motion of Delta printers was part of what drew me to them in the first place. Mobius Creator brings that fascination together with a practical engineering challenge.
 
-![Base assembly](https://<scrubbed-url-domain>/user-attachments/assets/abb470a2-2a86-47c7-89b4-1313ba386a0f)
+![Exploded base assembly](images/renders/Estructura%20base.png)
 
 ## Design approach
 
@@ -32,9 +32,9 @@ Mobius Creator aims to balance mechanical performance with practical manufacturi
 
 The guiding distinction is between **repeatable, stable mechanics** and **small geometric deviations that can be calibrated**. Design choices and trade-offs, including alternatives not selected, will be documented in dedicated design principles and design decisions files as the project develops.
 
-![Belt tensioner](https://<scrubbed-url-domain>/user-attachments/assets/59e2f0c5-1e4c-4e42-9827-b95167aa4b26)
+![Belt tensioner](images/renders/tensor%20posicionado.png)
 
-![Carriage](https://<scrubbed-url-domain>/user-attachments/assets/3b429b73-4fd4-45d2-b7f4-8f37e9632786)
+![Carriage](images/renders/carro%20lado%20ruedas.png)
 
 ## What is being developed
 
@@ -58,11 +58,11 @@ A future release is intended to include a bill of materials, editable and versio
 
 ### Upper tower support
 
-![Upper tower support](https://<scrubbed-url-domain>/user-attachments/assets/ba235d99-059a-4ee0-8339-9d9bb1cc3e29)
+![Upper tower support](images/prototipo/soporte%20superior%20torre.JPG)
 
 ### Carriage detail
 
-![Carriage detail](https://<scrubbed-url-domain>/user-attachments/assets/0ae5da21-a42a-4deb-bd17-aea6d9d68dd7)
+![Carriage detail](images/prototipo/detalle%20carro.JPG)
 
 ## Participation
 
